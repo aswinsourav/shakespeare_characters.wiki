@@ -60,7 +60,10 @@ The following are the outputs from some of the plays:
 
 
 ## References:
-<p/>[1] https://cs.stanford.edu/~quocle/paragraph_vector.pdf
-<p/>[2] https://github.com/tensorflow/tensorflow/blob/r1.2/tensorflow/examples/tutorials/word2vec/word2vec_basic.py
-<p/>[3] https://github.com/wangz10/tensorflow-playground/blob/master/doc2vec.py
-<p/>[4] http://ruder.io/word-embeddings-1/index.html
+[1] https://cs.stanford.edu/~quocle/paragraph_vector.pdf
+
+[2] https://github.com/tensorflow/tensorflow/blob/r1.2/tensorflow/examples/tutorials/word2vec/word2vec_basic.py
+
+[3] https://github.com/wangz10/tensorflow-playground/blob/master/doc2vec.py
+
+[4] http://ruder.io/word-embeddings-1/index.html
