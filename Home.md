@@ -45,16 +45,17 @@ The generate_batch_pvdbow generates batches for PVDBOW model. The inputs to this
 The project using multi-dimensional scaling (MDS) for visualizing the document vectors. Cosine-similarity is used as a quantity of measure. The output is saved in an image file.
 
 The following are the outputs from some of the plays:
+### Romeo and Juliet:
 
+![](https://github.com/aswinsourav/shakespeare_characters/blob/master/romeo%20and%20juliet.png)
 
-
-
-
-
- 
-
+### Hamlet:
 
 ![](https://github.com/aswinsourav/shakespeare_characters/blob/master/hamlet.png)
+
+### Antony and Cleopatra:
+
+
 
 
 
