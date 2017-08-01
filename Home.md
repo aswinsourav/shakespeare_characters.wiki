@@ -55,7 +55,7 @@ The following are the outputs from some of the plays:
 
 ### Antony and Cleopatra:
 
-
+![](https://github.com/aswinsourav/shakespeare_characters/blob/master/antony%20and%20cleopatra.png)
 
 
 
