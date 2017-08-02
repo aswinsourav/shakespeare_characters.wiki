@@ -1,17 +1,17 @@
 # Objective:
-To create vector representation of characters in Shakespeare plays using Tensorflow, and find the similarity between them based on their corresponding vectors.
+To create vector representation of characters in Shakespeare plays using PVDM and PV-DBOW in Tensorflow, and visualize the vectors using MDS.
 
 ## Doc2Vec:
-This is an extension of the famous Word2Vec concept by Mikolov et al. Neural networks are used to create vector representation of documents based on its words. Mikolov et al [1] proposed two different methods of creating Doc2Vec:
+This is an extension of the famous Word2Vec algorithm by Mikolov et al. Neural networks are used to create vector representation of documents based on its words. Mikolov et al [1] proposed two different methods of creating Doc2Vec:
 * PVDM (Distributed Memory for Paragraph Vectors) - In this method the vector representation of document, along with the vectors for each word in a window is combined to predict the next word in the text window. The vector that most accurately predicts the next word in the sequence, is the most suited representation for that document. 
 * PV-DBOW (Paragraph vector using document bag of words) - In this method the document vector does not have the support of any word vectors to predict the next word in the sequence. A random sample of words of window size W is sampled from the document. Then the document vector is made to predict the central word form the window. Although, in the project, the document is made the predict all the words in the window.
 Mikolov, in his paper has recommended using a combination of PVDM and PV-DBOW to get the document vectors.
 
 ## Implementation:
-The implementation of PVDM and PV-DBOW made in this project, heavily leans on the prior works by [2] and [3]. The PVDM method is implemented by [3] and is used as is. I have implemented PV-DBOW using tensorflow api.
+The implementation of PVDM and PV-DBOW in this project heavily leans on the prior works by [2] and [3]. The PVDM method is implemented by [3] and is used as is. I have implemented PV-DBOW using tensorflow .
 
 ### Data Collection:
-The util function extract_plays is used for data collection. Beautiful Soup package was used to scrape all the play's from http://shakesphere.mit.edu. There are two parts to this data collection:<P/>
+The util function extract_plays is used for data collection. Beautiful Soup and urllib python packages were used to scrape all the play's from http://shakesphere.mit.edu. There are two parts to this data collection:<P/>
 1) Identifying all the play's from the home page.<P/>
 2) Parsing each play's text and loading into a dataframe.
 
@@ -28,8 +28,8 @@ The final table has the following structure:
 
 This table is then written to a csv file for use downstream. Only if this file is not present, will the extract process gather data.
 
-### Document for a Character:
-For a specific play eg, Hamlet, which is to be passed a parameter, every speech made by a character is combined to create a document. The words in the document is used to obtain its vector representation using the above mentioned methods. The function get_speech_by_character returns all the characters in the given play along with their combined speech.
+### Document for each Character:
+For a specific play, eg Hamlet, which is to be passed a parameter, every speech made by a character in the play is combined to create a document. The words in the document is used to obtain its vector representation using the above mentioned methods. The function get_speech_by_character returns all the characters in the given play along with their speech.
 
 ### Document and its Word ID's:
 I have reused the function build_dataset from [2] and build_doc_dataset from [3]. These functions basically creates id's for every document and word. These functions are quite intuitive and can be easily understood from their code.
